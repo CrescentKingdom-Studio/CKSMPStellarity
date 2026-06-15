@@ -11,7 +11,14 @@
 							"function": "minecraft:set_components",
 							"components": {
 								"minecraft:profile": {
-									"id": [-1642200877,1053835863,-1691368959,1864103193]
+									"name": "Miscodes",
+									"id": [307435929,-1437908611,-1991127392,-578653901],
+									"properties": [
+										{
+											"name": "textures",
+											"value": "ewogICJ0aW1lc3RhbXAiIDogMTc4MTUzNDcwNDcwNCwKICAicHJvZmlsZUlkIiA6ICIxMjUzMTk5OWFhNGI0MTdkODk1MWNlYTBkZDgyNzEzMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJNaXNjb2RlcyIsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS85ZDA1MjhmMWU4MDc4ZDQxYWU2MGNkMmZmZWY2NmQ2MmMyOWQzZDIxYThjN2E5MWMyZWZjMmZkOGQ4NGI5MTM5IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0sCiAgICAiQ0FQRSIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2I0MGE5MmUzMmI1N2ZkNzMyYTAwZmMzMjVlN2FmYjAwYTdjYTc0OTM2YWQ1MGQ4ZTg2MDE1MmU0ODJjZmJkZSIKICAgIH0KICB9Cn0="
+										}
+									]
 								},
 								"minecraft:custom_data": "{stellarity.head_id:54,stellarity.special_item:\"treasure_head\"}"
 							}
@@ -43,17 +50,12 @@
 							"function": "minecraft:set_components",
 							"components": {
 								"minecraft:profile": {
-									"name": "TheTechnoFakerz",
-									"id": [
-										560947704,
-										-1562424989,
-										-1894275595,
-										-546367270
-									],
+									"name": "Miscodes",
+									"id": [307435929,-1437908611,-1991127392,-578653901],
 									"properties": [
 										{
 											"name": "textures",
-											"value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmUwYmQ1M2MyOGU0NWY3OTk3OTZhZjI1NjgxNzM2M2Y5NTZkMjkzZDVlOTNhZDAzZTNiNjc1NDhjOGY2MGNjMiJ9fX0="
+											"value": "ewogICJ0aW1lc3RhbXAiIDogMTc4MTUzNDcwNDcwNCwKICAicHJvZmlsZUlkIiA6ICIxMjUzMTk5OWFhNGI0MTdkODk1MWNlYTBkZDgyNzEzMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJNaXNjb2RlcyIsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS85ZDA1MjhmMWU4MDc4ZDQxYWU2MGNkMmZmZWY2NmQ2MmMyOWQzZDIxYThjN2E5MWMyZWZjMmZkOGQ4NGI5MTM5IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0sCiAgICAiQ0FQRSIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2I0MGE5MmUzMmI1N2ZkNzMyYTAwZmMzMjVlN2FmYjAwYTdjYTc0OTM2YWQ1MGQ4ZTg2MDE1MmU0ODJjZmJkZSIKICAgIH0KICB9Cn0="
 										}
 									]
 								},
