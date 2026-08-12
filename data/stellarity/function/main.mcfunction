@@ -5,11 +5,11 @@
 #function stellarity:utils/main
 
 #execute as @a at @s run function stellarity:loops/player/main
-execute as @e[type=marker,tag=stellarity.marker] at @s run function stellarity:loops/marker/main
+execute in minecraft:the_end as @e[type=marker,tag=stellarity.marker,x=0] at @s run function stellarity:loops/marker/main
 #execute as @e[type=item,tag=stellarity.item] at @s run function stellarity:loops/item_loop
 
 # End City Crystal loop
-execute as @e[type=end_crystal,tag=stellarity.end_city.crystal] at @s run function stellarity:post_gen/end_city/crystal/main
+execute in minecraft:the_end as @e[type=end_crystal,tag=stellarity.end_city.crystal,x=0] at @s run function stellarity:post_gen/end_city/crystal/main
 
 # Moved from far_end:structures/check
-execute as @e[type=minecraft:end_crystal,predicate=stellarity:structures/exit_portal_crystal] at @s run function far_end:structures/replace/exit_portal
+execute in minecraft:the_end as @e[type=minecraft:end_crystal,predicate=stellarity:structures/exit_portal_crystal,x=0] at @s run function far_end:structures/replace/exit_portal
